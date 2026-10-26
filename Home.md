@@ -14,6 +14,7 @@ The MVP will be presented on **8 December 2026**.
 ## Quick links
 
 |---|---|
+|---|---|
 | Repository | [exceev-technology/rembo](https://github.com/exceev-technology/rembo) |
 | Sprint board | [GitHub Project "Rembo"](https://github.com/orgs/exceev-technology/projects/1) |
 | Report a bug / propose a feature | [New issue](https://github.com/exceev-technology/rembo/issues/new/choose) |
