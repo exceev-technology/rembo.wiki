@@ -15,22 +15,22 @@ The MVP will be presented on **8 December 2026**.
 
 | | |
 |---|---|
-| 📦 Repository | [exceev-technology/rembo](https://github.com/exceev-technology/rembo) |
-| 🗂️ Sprint board | [GitHub Project "Rembo"](https://github.com/orgs/exceev-technology/projects/1) |
-| 🐛 Report a bug / 💡 propose a feature | [New issue](https://github.com/exceev-technology/rembo/issues/new/choose) |
-| 💬 Questions & ideas | [GitHub Discussions](https://github.com/exceev-technology/rembo/discussions) |
-| 🎨 Brand guidelines | [Charte de marque](https://exceev-technology.github.io/rembo/brand/): logo, colors, typography, tone |
-| 🤝 How to contribute | [CONTRIBUTING.md](https://github.com/exceev-technology/rembo/blob/main/CONTRIBUTING.md) |
-| 🔐 Report a vulnerability | [Security policy](https://github.com/exceev-technology/rembo/security/policy) |
+| Repository | [exceev-technology/rembo](https://github.com/exceev-technology/rembo) |
+| Sprint board | [GitHub Project "Rembo"](https://github.com/orgs/exceev-technology/projects/1) |
+| Report a bug / propose a feature | [New issue](https://github.com/exceev-technology/rembo/issues/new/choose) |
+| Questions & ideas | [GitHub Discussions](https://github.com/exceev-technology/rembo/discussions) |
+| Brand guidelines | [Charte de marque](https://exceev-technology.github.io/rembo/brand/): logo, colors, typography, tone |
+| How to contribute | [CONTRIBUTING.md](https://github.com/exceev-technology/rembo/blob/main/CONTRIBUTING.md) |
+| Report a vulnerability | [Security policy](https://github.com/exceev-technology/rembo/security/policy) |
 
 ## MVP at a glance
 
 | Step | What happens |
 |---|---|
-| 📸 **Capture** | Photo or upload of a receipt from the Android / iOS app |
-| 🧠 **Understand** | OCR suggests date, supplier, amount, currency and VAT; the employee checks and corrects |
-| ✅ **Approve** | Agents check the company policy; the manager approves or rejects with a reason. No self-approval |
-| 📤 **Export** | The accountant exports approved expenses as a documented **CSV** that any accounting software can import |
+| **Capture** | Photo or upload of a receipt from the Android / iOS app |
+| **Understand** | OCR suggests date, supplier, amount, currency and VAT; the employee checks and corrects |
+| **Approve** | Agents check the company policy; the manager approves or rejects with a reason. No self-approval |
+| **Export** | The accountant exports approved expenses as a documented **CSV** that any accounting software can import |
 
 **Stack:** Flutter (Android + iOS) · Supabase (Postgres, Auth, RLS, Storage, Edge Functions) · AI agents connected through MCP.
 
@@ -58,4 +58,4 @@ The MVP will be presented on **8 December 2026**.
 The wiki source lives in [`docs/wiki/`](https://github.com/exceev-technology/rembo/tree/main/docs/wiki) in the repository.
 It is published here automatically by the **Publish wiki** workflow on every merge to `main`.
 
-✏️ **To edit a page, open a pull request that changes `docs/wiki/`.** Edits made in the GitHub web editor are overwritten at the next publish.
+**To edit a page, open a pull request that changes `docs/wiki/`.** Edits made in the GitHub web editor are overwritten at the next publish.
