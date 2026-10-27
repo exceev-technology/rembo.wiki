@@ -1,4 +1,4 @@
-**[Home](Home)**
+**[🏠 Home](Home)**
 
 **Product**
 - [Product Vision](Product-Vision)
